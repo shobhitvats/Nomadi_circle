@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nomadi Circle
 
-## Getting Started
+**Nomadi Circle** is a next-generation social travel platform designed to connect travelers, help them plan trips, and discover new experiences. Built with Next.js 16, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 1. Social Feed (`/feed`)
+- **Stories**: Share ephemeral travel moments.
+- **Posts**: Share photos and trip summaries.
+- **Interactions**: Like, comment, and save posts.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Destination Discovery (`/explore`)
+- **AI Planner**: Generate itineraries based on your vibe.
+- **Destination Wiki**: Detailed guides for places like Manali, Goa, and Spiti.
+- **Filters**: Find places by region, budget, and vibe.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Community (`/community`)
+- **Group Chats**: Connect with travelers in real-time.
+- **Private Groups**: Plan trips with friends.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Travel Partners (`/go-out`)
+- **Partner Finder**: Find people to travel with.
+- **Post Needs**: Request travel buddies for specific trips.
 
-## Learn More
+### 5. Festivals (`/festivals`)
+- **Calendar**: Discover cultural events by month.
+- **Event Details**: Get the vibe check and pro tips.
 
-To learn more about Next.js, take a look at the following resources:
+### 6. Stays (`/stays`)
+- **Accommodation Finder**: Hostels, homestays, and hotels.
+- **Booking Flow**: Seamless booking experience.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 7. Global AI Assistant
+- **Nomadi AI**: A floating assistant to help you navigate the app and plan trips.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛠️ Tech Stack
 
-## Deploy on Vercel
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **Icons**: Lucide React
+- **Components**: Custom Design System (Radix UI primitives)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🏃‍♂️ Getting Started
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+2.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
+
+3.  **Open the app**:
+    Visit [http://localhost:3000](http://localhost:3000)
+
+## 🏗️ Project Structure
+
+- `src/app`: Next.js App Router pages and API routes.
+- `src/components`: Reusable UI components.
+- `src/features`: Feature-specific components and logic.
+- `src/lib`: Utilities and helpers.
